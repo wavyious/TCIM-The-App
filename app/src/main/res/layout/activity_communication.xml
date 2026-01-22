@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/communication"
+        android:contentDescription="Finance Commission Background" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#AA000000" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/commissionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Communication Commission"
+                android:textColor="@android:color/white"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/roboto_bold" />
+
+            <TextView
+                android:id="@+id/commissionSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Our Voice, Your Impact."
+                android:textColor="#CCCCCC"
+                android:textSize="18sp"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/roboto_regular" />
+
+            <View
+                android:layout_width="60dp"
+                android:layout_height="3dp"
+                android:layout_marginTop="12dp"
+                android:background="@android:color/white" />
+
+            <TextView
+                android:id="@+id/commissionDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:lineSpacingExtra="6dp"
+                android:text="As our voice to the world, the Communication Commission creates content, handles social media, and crafts our visual identity. They ensure our message reaches far and wide, with creativity and clarity.
+
+"
+                android:fontFamily="@font/roboto_regular" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

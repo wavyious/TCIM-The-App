@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/offline_donation_bg.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#e3f2fd"
+        android:centerColor="#bbdefb"
+        android:endColor="#e3f2fd"
+        android:angle="90"/>
+</shape>
+

@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/internal_relations"
+        android:contentDescription="Background" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#AA000000" />
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="600dp"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Internal Relations Commission"
+                    android:fontFamily="@font/roboto_bold"
+                    android:textColor="@android:color/white"
+                    android:textSize="28sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="One club, one heart."
+                    android:fontFamily="@font/roboto_regular"
+                    android:textColor="#CCCCCC"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="At the core of TCIM lies the Internal Relations Commission — the heartbeat of our community, where bonds are not just formed but nurtured, where laughter echoes through shared memories, and where the feeling of belonging transforms into a lifelong connection."
+                    android:fontFamily="@font/roboto_regular"
+                    android:textColor="@android:color/white"
+                    android:textSize="16sp"
+                    android:gravity="center"
+                    android:lineSpacingExtra="6dp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FIRMA"
+                android:fontFamily="@font/poppins_black"
+                android:textColor="@android:color/white"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:layout_marginTop="40dp"
+                android:gravity="center" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/interne_firma_white"
+                android:contentDescription="Firma Collage"
+                android:layout_marginTop="12dp"
+                android:adjustViewBounds="true" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A picnic in the countryside of Bizerte — FIRMA was more than just an escape; it was a moment of pure connection, where strangers became friends, and the spirit of TUNI'ACT came alive under open skies and shared laughter."
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_marginTop="16dp"
+                android:gravity="center" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginTop="24dp">
+
+                <com.google.android.exoplayer2.ui.PlayerView
+                    android:id="@+id/firma2Video"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    app:use_controller="false"
+                    app:resize_mode="fit" />
+
+                <ImageButton
+                    android:id="@+id/btnPlayPause1"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/ic_play_circle"
+                    android:contentDescription="Play/Pause"
+                    app:tint="@android:color/white"
+                    android:layout_marginTop="8dp" />
+            </LinearLayout>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Memories from Firma 2.0"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="italic"
+                android:fontFamily="@font/roboto_medium"
+                android:layout_marginTop="8dp"
+                android:gravity="center" />
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Integration Day"
+                android:fontFamily="@font/poppins_black"
+                android:textColor="@android:color/white"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:layout_marginTop="40dp"
+                android:gravity="center" />
+
+            <ViewFlipper
+                android:id="@+id/integrationSlideshow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:inAnimation="@android:anim/fade_in"
+                android:outAnimation="@android:anim/fade_out"
+                android:autoStart="true"
+                android:flipInterval="3000"
+                android:layout_gravity="center">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/image1"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/image10"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/image11"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop" />
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/image4"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/image5"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/image6"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/image7"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/image12"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/image9"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+        </ViewFlipper>
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="The perfect kickoff to the year — filled with laughter, new friendships, team-building games, and a true taste of what it means to be part of the TCIM family."
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_marginTop="16dp"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Highlights from Integration Day 2024/2025"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="italic"
+                android:fontFamily="@font/roboto_medium"
+                android:layout_marginTop="8dp"
+                android:gravity="center" />
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TAKWIRA"
+                android:fontFamily="@font/poppins_black"
+                android:textColor="@android:color/white"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:layout_marginTop="40dp"
+                android:gravity="center" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/takwira"
+                android:contentDescription="Takwira"
+                android:layout_marginTop="12dp"
+                android:adjustViewBounds="true" />
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/f2"
+                android:contentDescription="Takwira"
+                android:layout_marginTop="12dp"
+                android:adjustViewBounds="true" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/f3"
+                android:contentDescription="Takwira"
+                android:layout_marginTop="12dp"
+                android:adjustViewBounds="true" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/f5"
+                android:contentDescription="Takwira"
+                android:layout_marginTop="12dp"
+                android:adjustViewBounds="true" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="More than just a game, the TUNI'ACT football match brought out fierce team spirit, echoing with cheers, high-fives, and friendly rivalry. On that field, we weren't just playing—we were bonding, sweating, laughing, and building something stronger than victory: unity."
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_marginTop="16dp"
+                android:gravity="center" />
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VOLLEYBALL BEACH DAYS"
+                android:fontFamily="@font/poppins_black"
+                android:textColor="@android:color/white"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:layout_marginTop="40dp"
+                android:gravity="center" />
+
+            <ViewFlipper
+                android:id="@+id/volleySlideshow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:inAnimation="@android:anim/fade_in"
+                android:outAnimation="@android:anim/fade_out"
+                android:autoStart="true"
+                android:flipInterval="3000"
+                android:layout_gravity="center">
+
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/v1"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/v2"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/v3"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop" />
+
+            </ViewFlipper>
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sun, sand, and spikes — our beach and volleyball days were the perfect blend of adrenaline and serenity. With every serve and splash, barriers fell away and friendships grew stronger, proving once again that the best memories are made under the sun with your chosen family."
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:fontFamily="@font/roboto_regular"
+                android:layout_marginTop="16dp"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Highlights from our beach-volleyball matches"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="italic"
+                android:fontFamily="@font/roboto_medium"
+                android:layout_marginTop="8dp"
+                android:gravity="center" />
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
+
